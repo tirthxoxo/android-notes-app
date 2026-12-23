@@ -1,11 +1,11 @@
 # Notes App — Android
 
 ## 🚀 Live Demo
-https://muse.ai/s/tier-1-project-demos-sxh71jo6xcxcxu2/BqsiNpBqGJFPkZk4KbYWvKBmb8wBEoME25kMYW37qk8
+https://tirthxoxo.github.io/demos/
 
 ![Android Notes](docs/screenshot.svg)
 
-**Live demo:** https://muse.ai/s/tier-1-project-demos-sxh71jo6xcxcxu2/BqsiNpBqGJFPkZk4KbYWvKBmb8wBEoME25kMYW37qk8
+**Live demo:** https://tirthxoxo.github.io/demos/
 
 Native Android notes app with a clean Material 3 dark UI.
 
