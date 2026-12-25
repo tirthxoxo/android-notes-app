@@ -33,3 +33,8 @@ Main source: `app/src/main/java/com/tirth/notes/MainActivity.kt`
 
 ## Author
 Tirth Darji — [github.com/tirthxoxo](https://github.com/tirthxoxo)
+
+## Languages & architecture
+- **Kotlin + Jetpack Compose** — Android UI (search/pin/add/delete)
+- **SQL** — `app/src/main/assets/schema.sql` Room/SQLite notes schema (persistence roadmap; current demo is in-memory, stated honestly)
+- **Kotlin unit tests** — `app/src/test/java/com/tirth/notes/NoteLogicTest.kt` search + pin ordering
